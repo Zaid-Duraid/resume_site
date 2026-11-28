@@ -9,3 +9,6 @@ resume.fdb_latexmk
 resume.fls
 resume.log
 resume.synctex.gz
+
+# Cover letters (private)
+cover_letters/
