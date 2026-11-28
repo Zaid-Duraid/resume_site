@@ -153,11 +153,11 @@
 \begin{document}
 
 \begin{center}
-    \textbf{\Huge \scshape Zaid Duraid} \\ \vspace{1pt}
-    % ###-###-#### $|$ \href{mailto:x@x.com}{\textcolor{blue}{name@domain}} $|$ 
-    \href{https://www.zaidduraid.com}{\textcolor{blue}{\Mundus~zaidduraid.com}} $|$
-    \href{https://www.linkedin.com/in/zaid-duraid/}{\includegraphics[width=0.015\textwidth]{linkedin_img.png}\textcolor{blue}{~linkedin.com/in/zaid-duraid}} $|$
-    \href{https://github.com/Zaid-Duraid}{\raisebox{-0.2\height}{\includegraphics[width=0.025\textwidth]{github_img.png}}\textcolor{blue}{github.com/Zaid-Duraid}}
+  \textbf{\Huge \scshape Zaid Duraid} \\ \vspace{1pt}
+  \href{https://www.zaidduraid.com}{\textcolor{blue}{\Mundus~zaidduraid.com}} $|$
+  \href{https://www.linkedin.com/in/zaid-duraid/}{\includegraphics[width=0.015\textwidth]{linkedin_img.png}\textcolor{blue}{~linkedin.com/in/zaid-duraid}} $|$
+  {\textcolor{blue}{\Letter~zaidahmedduraid@gmail.com}} $|$
+  {\textcolor{blue}{Citizenship: }\includegraphics[width=0.030\textwidth]{flag_of_canada.png}} {\textcolor{blue}{Canadian}}
 \end{center}
 %-----------EDUCATION-----------
 \section{Education}
@@ -179,20 +179,23 @@
   \resumeSubHeadingListStart
 
   \resumeSubheading
-    {Firmware Validation Engineer Intern}{Jan. 2026 - Apr. 2026, Aug. 2026 - Present}
+    {FPGA PIL Firmware Validation Engineer Intern}{Jan. 2026 - Apr. 2026, Aug. 2026 - Present}
     {Tesla Inc.}{Palo Alto, California, USA}
     \resumeItemListStart
-      \resumeItem{Implemented \textbf{LIN in Verilog on a Xilinx FPGA} for processor-in-the-loop (PIL) validation, with a Linux driver and fault injection paths, helping unblock PIL coverage for \(\sim\)92\% of drive inverter (DI) firmware configs}
-      \resumeItem{Migrated a novel-design \textbf{Simulink PMSR motor model to a Xilinx FPGA in Verilog},
-                 enabling developers to seamlessly conduct PIL dyno testing in realtime for DI firmware configs not ready for high-load HIL}
-      % \resumeItem{Drove adoption of \textbf{PIL developer and coding agent workflow improvements} such as optimized markdown documentation and
-      %       embedded runtime-readable git-hash metadata in FPGA bitstreams}
-      \resumeItem{Developed \textbf{PIL fault-handling validation tests in Pytest} for verifying correct and timely fault responses 
-            across DI firmware configs, including 6+ fault scenarios across gate driver, power, and electrical oil pump systems}
+      \resumeItem{Translated \textbf{PMSRM and induction-motor Simulink models into fixed-point FPGA RTL (Verilog)}, discretizing continuous-time equations
+                  for real-time closed-loop PIL testing in CI and 10x faster iteration for developers otherwise requiring HIL dynos or vehicle OTA access}
+      \resumeItem{Implemented \textbf{LIN physical/data-link layers in Verilog} along with an associated Linux driver, stub LIN ECU Rust models, and fault-injection paths,
+                  helping enable PIL coverage for \(\sim\)92\% of drive inverter ECU firmware configs}
+      \resumeItem{Built a \textbf{SystemVerilog JTAG debugger and AXI-DMA Linux driver}, enabling \(\sim\)2x faster flashing on the PIL cluster than with Vivado JTAG IP
+                  and real-time on-chip SRAM read/write in the Rust test runtime}
+      % \resumeItem{Built a JTAG driver in C for TI C2000 (C28x) MCUs for use in PIL CI \& Pytests across 25+ cluster nodes, enabling memory/flash read-write-verify, 
+      %             breakpoints, halt/resume/reset, and register access } 
+      \resumeItem{Developed \textbf{12+ PIL fault-response/timing tests in pytest} for gate-driver, power, motor-control, and oil-pump faults;
+                  debugged C firmware and RTL models using CAN MDF traces, JTAG, and other internal tooling}
       % \resumeItem{Added PIL coverage for 50\% of the brake-by-wire system with \textbf{Verilog service motor and gate driver IC models } }
-      \resumeItem{Unblocked PIL for 50\% of brake-by-wire firmware configs via \textbf{Verilog BLDC motor \& SPI gate-driver models }}
     \resumeItemListEnd
-    
+
+
     \resumeSubheading
       {Advanced Research Electrical Engineer Intern}{May 2025 - Aug. 2025}
       {Solace Power}{St. John's, NL, Canada}
@@ -240,15 +243,15 @@
 %-----------PROJECTS-----------
 \section{Projects \& Extracurriculars}
     \resumeSubHeadingListStart
-      \resumeProjectSubheading
-          {Part Time Founding Engineer}{Dec. 2025 - July 2026}
-          {OmaScan}{TypeScript, Node.js, React, React Three Fiber, AWS CDK}
-          \resumeItemListStart
-            \resumeItem{Contributed to a full-stack cloud application for uploading, hosting, and interacting with 3D GLB scans 
-                        for occupational therapist (OT) home assessments, \textbf{hosting real patient data for dozens of pilot OTs}}
-            \resumeItem{Integrated PIPEDA-compliant product analytics using PostHog, \textbf{providing previously unavailable visibility
-                        into daily active users and in-app usage patterns} across development, staging, and production environments}  
-          \resumeItemListEnd
+      % \resumeProjectSubheading
+      %     {Part-Time Founding Engineer}{Dec. 2025 - July 2026}
+      %     {OmaScan}{TypeScript, Node.js, React, React Three Fiber, AWS CDK}
+      %     \resumeItemListStart
+      %       \resumeItem{Contributed to a full-stack cloud application for uploading, hosting, and interacting with 3D GLB scans 
+      %                   for occupational therapist (OT) home assessments, \textbf{hosting real patient data for dozens of pilot OTs}}
+      %       \resumeItem{Integrated PIPEDA-compliant product analytics using PostHog, \textbf{providing previously unavailable visibility
+      %                   into daily active users and in-app usage patterns} across development, staging, and production environments}  
+      %     \resumeItemListEnd
       \resumeProjectSubheading
           {Student Design Team Software Co-Lead}{Aug. 2023 - Dec. 2025}
           {Eastern Edge Robotics}{Python, C/C++}
@@ -261,12 +264,12 @@
             \resumeItem{Competed and presented alongside the team at the International MATE ROV Competition Explorer Class 
                         in 2023, 2024, and 2025, \textbf{placing 11th, 9th, and 3rd in the world out of around 20-30 teams}, respectively}
           \resumeItemListEnd
-      % \resumeProjectHeading
-      % {\textbf{\textcolor{ForestGreen}{Photosphere Board}} - \emph{KiCad}}{Dec. 2024 - Jan. 2025}
-      % \resumeItemListStart
-      %   \resumeItem{Designed a \textbf{PCB in KiCad} that interfaces with the Raspberry Pi Compute Module 4 and includes 
-      %               \textbf{dual MIPI CSI camera ports and USB 2.0} for multi-view video streaming in a space-constrained 5x10x5 cm environment}
-      % \resumeItemListEnd
+      \resumeProjectHeading
+      {\textbf{\textcolor{ForestGreen}{Photosphere Board}} - \emph{KiCad}}{Dec. 2024 - Jan. 2025}
+      \resumeItemListStart
+        \resumeItem{Designed a \textbf{PCB in KiCad} that interfaces with the Raspberry Pi Compute Module 4 and includes 
+                    \textbf{dual MIPI CSI camera ports and USB 2.0} for multi-view video streaming in a space-constrained 5x10x5 cm environment}
+      \resumeItemListEnd
     \resumeSubHeadingListEnd
 
 
