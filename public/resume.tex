@@ -183,14 +183,14 @@
     {Tesla Inc.}{Palo Alto, California, USA}
     \resumeItemListStart
       \resumeItem{Translated \textbf{PMSRM and induction-motor Simulink models into fixed-point FPGA RTL (Verilog)}, discretizing continuous-time equations
-                  for real-time closed-loop PIL testing in CI and 10x faster iteration for developers otherwise requiring HIL dynos or vehicle OTA access}
+                  for real-time closed-loop PIL testing in CI and cutting iteration time by 1-5 days for developers otherwise requiring HIL dynos or vehicle OTA access}
       \resumeItem{Implemented \textbf{LIN physical/data-link layers in Verilog} along with an associated Linux driver, stub LIN ECU Rust models, and fault-injection paths,
                   helping enable PIL coverage for \(\sim\)92\% of drive inverter ECU firmware configs}
-      \resumeItem{Built a \textbf{SystemVerilog JTAG debugger and AXI-DMA Linux driver}, enabling \(\sim\)2x faster flashing on the PIL cluster than with Vivado JTAG IP
-                  and real-time on-chip SRAM read/write in the Rust test runtime}
+      \resumeItem{Built a \textbf{SystemVerilog JTAG debugger and AXI-DMA Linux driver}, enabling \(\sim\)2x faster flashing on the PIL cluster compared to 
+                  CAN UDS and real-time on-chip memory read/write in the Rust test runtime}
       % \resumeItem{Built a JTAG driver in C for TI C2000 (C28x) MCUs for use in PIL CI \& Pytests across 25+ cluster nodes, enabling memory/flash read-write-verify, 
       %             breakpoints, halt/resume/reset, and register access } 
-      \resumeItem{Developed \textbf{12+ PIL fault-response/timing tests in pytest} for gate-driver, power, motor-control, and oil-pump faults;
+      \resumeItem{Added new coverage with \textbf{12+ PIL fault-response/timing tests in pytest} for gate-driver, power, motor-control, and oil-pump faults;
                   debugged C firmware and RTL models using CAN MDF traces, JTAG, and other internal tooling}
       % \resumeItem{Added PIL coverage for 50\% of the brake-by-wire system with \textbf{Verilog service motor and gate driver IC models } }
     \resumeItemListEnd
